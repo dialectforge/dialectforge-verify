@@ -1,0 +1,22 @@
+# Build output
+/target
+
+# Library crates do not commit Cargo.lock
+Cargo.lock
+
+# OS / editor cruft
+.DS_Store
+*.swp
+*~
+.idea/
+.vscode/
+
+# Local secrets / test keys
+.env
+*.secret
+DFVERIFY_KEY
+
+# Artifacts
+*.exe
+*.pdb
+*.rlib
